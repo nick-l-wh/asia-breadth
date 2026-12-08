@@ -1,10 +1,10 @@
 {
  "hk": {
   "state": "持倉",
-  "text": "2026-10-23 買入，恒指 -3.21%；T2108 > 60 賣出",
+  "text": "2026-10-23 買入，恒指 -2.34%；T2108 > 60 賣出",
   "event": "none",
-  "raw": "date=2026-12-07 t2108=26.96 state=HOLD\nholding since 2026-10-23 t2108_in=20.45 hsi_in=23093 hsi_ret=-3.21% tracker_ret=-5.30% sell when T2108 > 60",
-  "date": "2026-12-07"
+  "raw": "date=2026-12-08 t2108=30.33 state=HOLD\nholding since 2026-10-23 t2108_in=20.45 hsi_in=23093 hsi_ret=-2.34% tracker_ret=-4.29% sell when T2108 > 60",
+  "date": "2026-12-08"
  },
  "jp": {
   "state": "持倉",
@@ -20,5 +20,5 @@
   "raw": "Date 2026-12-07  T2108 61.0  ASX200 9,142.1\nSignal today: none\nPosition: HOLDING since 2026-10-09 (ASX200 8,716.6, T2108 34.1); P/L +4.88%; sell when T2108 > 70",
   "date": "2026-12-07"
  },
- "updated": "2026-12-07 17:50 HKT"
+ "updated": "2026-12-08 17:33 HKT"
 }
