@@ -1,17 +1,17 @@
 {
  "hk": {
   "state": "持倉",
-  "text": "2026-10-23 買入，恒指 -1.71%；T2108 > 60 賣出",
+  "text": "2026-10-23 買入，恒指 -3.07%；T2108 > 60 賣出",
   "event": "none",
-  "raw": "date=2026-12-24 t2108=41.04 state=HOLD\nholding since 2026-10-23 t2108_in=20.38 hsi_in=23093 hsi_ret=-1.71% tracker_ret=-3.79% sell when T2108 > 60",
-  "date": "2026-12-24"
+  "raw": "date=2026-12-28 t2108=37.09 state=HOLD\nholding since 2026-10-23 t2108_in=20.38 hsi_in=23093 hsi_ret=-3.07% tracker_ret=-5.13% sell when T2108 > 60",
+  "date": "2026-12-28"
  },
  "jp": {
-  "state": "持倉",
-  "text": "2026-11-05 買入，日經 -1.36%；T2108 > 70 賣出",
-  "event": "none",
-  "raw": "date=2026-12-25 t2108=66.75 state=HOLD\nholding since 2026-11-05 t2108_in=34.53 nikkei_in=61078 nikkei_ret=-1.36% topix_ret=-1.06%",
-  "date": "2026-12-25"
+  "state": "今日賣出",
+  "text": "等 T2108 < 30",
+  "event": "SELL",
+  "raw": "date=2026-12-28 t2108=70.65 state=WAIT\nEVENT=SELL_TODAY bought 2026-11-05 nikkei_ret=-1.85% topix_ret=-0.75%",
+  "date": "2026-12-28"
  },
  "au": {
   "state": "持倉",
@@ -20,5 +20,5 @@
   "raw": "Date 2026-12-24  T2108 67.3  ASX200 9,026.9\nSignal today: none\nPosition: HOLDING since 2026-10-09 (ASX200 8,716.6, T2108 34.1); P/L +3.56%; sell when T2108 > 70",
   "date": "2026-12-24"
  },
- "updated": "2026-12-25 17:49 HKT"
+ "updated": "2026-12-28 17:51 HKT"
 }
